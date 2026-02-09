@@ -54,8 +54,8 @@ dependencies = [
 
 [[package]]
 name = "qoi"
-version = "0.1.0"
-source = "git+https://github.com/ersabajanes/qoi.git#c29b96816be42ec121241340c6160bfb6e3db43d"
+version = "0.1.1"
+source = "git+https://github.com/ersabajanes/qoi.git#cb78ac3a6f15ac5c2dc4130a06c5ac8ca44af7cd"
 
 [[package]]
 name = "quote"
